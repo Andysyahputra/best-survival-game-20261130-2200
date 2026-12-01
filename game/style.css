@@ -1,0 +1,65 @@
+/* BRINEWICK page: fullscreen canvas with letterboxing, readable legend. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: #061416;
+  color: #f2e8c9;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 14px; padding: 12px;
+}
+#game {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  max-height: calc(100vh - 190px);
+  aspect-ratio: 1280 / 800;
+  background: #0a2e3d;
+  border: 2px solid #e8dcc0;
+  outline: none;
+  cursor: crosshair;
+}
+#game:focus-visible {
+  outline: 3px solid #ffd76a;
+  outline-offset: 3px;
+}
+#legend {
+  width: min(1280px, 100vw);
+  background: rgba(10, 38, 40, 0.9);
+  border: 1px solid #e8dcc0;
+  padding: 10px 18px;
+}
+#legend h1 {
+  margin: 0 0 4px 0;
+  font-size: 20px;
+  color: #ffd76a;
+  letter-spacing: 2px;
+}
+#legend p { margin: 4px 0; font-size: 14px; line-height: 1.45; }
+#legend ul {
+  margin: 6px 0; padding-left: 20px;
+  columns: 2; column-gap: 28px;
+  font-size: 13px; line-height: 1.6;
+}
+#legend b { color: #ffd76a; }
+#legend .hint { color: #b8c9c2; font-size: 13px; }
+#legend code {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 1px 5px;
+  border-radius: 3px;
+  color: #ffd76a;
+}
+
+/* Screenshot mode (?shot=...): the canvas fills the whole window so the
+   capture is pure game, with no control legend below it. */
+body.shot-mode #legend { display: none; }
+body.shot-mode #stage { padding: 0; gap: 0; }
+body.shot-mode #game {
+  width: 1280px; height: 800px;
+  max-height: 100vh;
+  border: none;
+}

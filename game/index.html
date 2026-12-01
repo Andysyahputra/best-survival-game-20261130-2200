@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRINEWICK — Keep the Last Coal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" tabindex="0"
+    aria-label="Brinewick: a top-down survival game. Move with WASD, gather with E, craft with C, attack with the mouse."></canvas>
+  <section id="legend" aria-label="Controls">
+    <h1>BRINEWICK — Keep the Last Coal</h1>
+    <p>You are Neri, a stranded marsh tender carrying the coast's last living coal.
+       Gather reeds, shale and berries, raise a coalhouse, and survive three nights.
+       Darkness brings Dredgers that fear fire; Wickmoths eat the light itself.</p>
+    <ul>
+      <li><b>WASD / arrows</b> — move &nbsp;·&nbsp; <b>Shift</b> — sprint (extra hunger)</li>
+      <li><b>Mouse</b> — aim &nbsp;·&nbsp; <b>Left click</b> — attack / confirm building</li>
+      <li><b>E</b> (hold) — gather / repair &nbsp;·&nbsp; <b>1</b> — eat berry &nbsp;·&nbsp; <b>2</b> — use dressing</li>
+      <li><b>C</b> — craft &nbsp;·&nbsp; <b>F</b> — lantern &nbsp;·&nbsp; <b>R</b> — fuel coalhouse &nbsp;·&nbsp; <b>Q</b> — shutters</li>
+      <li><b>P</b> — pause &nbsp;·&nbsp; <b>M</b> — mute &nbsp;·&nbsp; <b>Right click / Esc</b> — cancel</li>
+    </ul>
+    <p class="hint">Survive until the end of Day 3 with a lit coalhouse to win.
+       Screenshot presets: add <code>?shot=night</code>, <code>?shot=day</code>,
+       <code>?shot=dusk</code> or <code>?shot=dawn</code> to the page address.</p>
+  </section>
+</main>
+<script defer src="world.js"></script>
+<script defer src="player.js"></script>
+<script defer src="daynight.js"></script>
+<script defer src="enemies.js"></script>
+<script defer src="crafting.js"></script>
+<script defer src="coalhouse.js"></script>
+<script defer src="hud.js"></script>
+<script defer src="audio.js"></script>
+<script defer src="main.js"></script>
+<script defer src="screenshot-states.js"></script>
+</body>
+</html>
